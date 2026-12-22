@@ -41,7 +41,7 @@ Revenue performance, customer reliability, and route economics.
 Maintenance costs, driver performance, and safety risk.
 
 <p align="center">
-  <img src="images/fleet__operations.png" alt="FleetFlow Fleet and Operations Dashboard" width="100%">
+  <img src="images/fleet___operations.png" alt="FleetFlow Fleet and Operations Dashboard" width="100%">
 </p>
 
 
