@@ -32,7 +32,7 @@ Every number in this repo was verified against the raw source data before publis
 Revenue performance, customer reliability, and route economics.
 
 <p align="center">
-  <img src="images/executive-overview.png" alt="FleetFlow Executive Overview Dashboard" width="100%">
+  <img src="images/executive_overview.png" alt="FleetFlow Executive Overview Dashboard" width="100%">
 </p>
 
 
@@ -41,7 +41,7 @@ Revenue performance, customer reliability, and route economics.
 Maintenance costs, driver performance, and safety risk.
 
 <p align="center">
-  <img src="images/fleet-operations.png" alt="FleetFlow Fleet and Operations Dashboard" width="100%">
+  <img src="images/fleet_operations.png" alt="FleetFlow Fleet and Operations Dashboard" width="100%">
 </p>
 
 
