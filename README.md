@@ -142,12 +142,10 @@ The model uses shared dimensions to support analysis across relevant facts. Cust
 | Total Miles | Sum of actual trip distance | Transportation activity |
 | Revenue Per Mile | Total revenue / Total miles | Revenue efficiency |
 | Fuel Margin Per Mile | (Revenue − Fuel gallons used × $3.90) / Miles | Estimated revenue contribution after fuel |
-| Profit Proxy Per Mile | (Revenue − Recorded fuel cost) / Miles | Revenue contribution after recorded fuel expense |
 | Total Maintenance Cost | Sum of maintenance expenditure | Asset maintenance costs |
 | Maintenance Cost Per Mile | Maintenance expenditure / Miles | Asset cost efficiency |
 | Total Downtime Hours | Sum of maintenance downtime hours | Fleet availability |
 | Driver On-Time % | On-time trips / Total trips × 100 | Driver-level service performance |
-| Average MPG | Average of trip-level MPG | Average trip fuel efficiency |
 | Total Incidents | Count of safety incident records | Incident frequency |
 | Incidents per 100K Miles | Incidents / Miles × 100,000 | Safety incident rate normalized for distance |
 | Preventable Incident % | Preventable incidents / Total incidents × 100 | Preventable incident share |
